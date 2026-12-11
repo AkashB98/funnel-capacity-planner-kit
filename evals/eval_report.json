@@ -1,0 +1,77 @@
+{
+  "all_pass": true,
+  "cases": [
+    {
+      "actual": "screening",
+      "case": "default_binding_stage",
+      "expected": "screening",
+      "pass": true
+    },
+    {
+      "actual": {
+        "acquisition": 0.0,
+        "activation": 0.0,
+        "onboarding": 0.0,
+        "screening": 240.0
+      },
+      "case": "default_final_backlog",
+      "expected": {
+        "acquisition": 0.0,
+        "activation": 0.0,
+        "onboarding": 0.0,
+        "screening": 240.0
+      },
+      "pass": true
+    },
+    {
+      "actual": 3,
+      "case": "default_solver_screening_additional",
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "actual": 7,
+      "case": "default_solver_screening_needed",
+      "expected": 7,
+      "pass": true
+    },
+    {
+      "actual": 768.0,
+      "case": "default_total_activated",
+      "expected": 768.0,
+      "pass": true
+    },
+    {
+      "actual": 4000.0,
+      "case": "default_total_entered",
+      "expected": 4000.0,
+      "pass": true
+    },
+    {
+      "actual": 240.0,
+      "case": "roomy_total_activated",
+      "expected": 240.0,
+      "pass": true
+    },
+    {
+      "actual": 537.6,
+      "case": "slow_screener_activated",
+      "expected": 537.6,
+      "pass": true
+    },
+    {
+      "actual": 528.0,
+      "case": "slow_screener_screening_backlog",
+      "expected": 528.0,
+      "pass": true
+    },
+    {
+      "actual": 5100.0,
+      "case": "spike_total_entered",
+      "expected": 5100.0,
+      "pass": true
+    }
+  ],
+  "passed": 10,
+  "total": 10
+}
