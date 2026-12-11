@@ -1,0 +1,17 @@
+{
+  "default_binding_stage": "screening",
+  "default_final_backlog": {
+    "acquisition": 0.0,
+    "activation": 0.0,
+    "onboarding": 0.0,
+    "screening": 240.0
+  },
+  "default_solver_screening_additional": 3,
+  "default_solver_screening_needed": 7,
+  "default_total_activated": 768.0,
+  "default_total_entered": 4000.0,
+  "roomy_total_activated": 240.0,
+  "slow_screener_activated": 537.6,
+  "slow_screener_screening_backlog": 528.0,
+  "spike_total_entered": 5100.0
+}
